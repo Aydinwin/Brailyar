@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f1e7">
+  <title>بریل‌یار | یادگیری بریل فارسی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-theme="olive" data-text="normal" data-density="balanced">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" data-page="home" aria-label="خانه بریل‌یار">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 5c-8 0-15 6-15 15 0 11 7 19 15 23 8-4 15-12 15-23C39 11 32 5 24 5Z"/><path d="M11 18c4-5 8-7 13-7s9 2 13 7M17 25h.2M31 25h.2M19 32c3 2 7 2 10 0M24 10v27"/></svg></span>
+        <span class="brand-copy"><strong>بریل‌یار</strong><small>یادگیری، لمس، پیشرفت</small></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="save-state"><i></i> ذخیرهٔ خودکار</span>
+        <button class="profile-chip" data-action="open-profiles" type="button"><span class="profile-avatar">آ</span><span id="top-profile-name">یادگیرنده</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+      </div>
+    </header>
+
+    <main id="page-content" class="page-content" tabindex="-1" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="ناوبری اصلی">
+      <button class="nav-item active" data-page="home" type="button"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>خانه</span></button>
+      <button class="nav-item" data-page="path" type="button"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21Zm0 0V21M8 7h8M8 11h8"/></svg><span>مسیر یادگیری</span></button>
+      <button class="nav-item" data-page="review" type="button"><svg viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5M5.5 9a7 7 0 0 1 12-2L20 12M4 12l2.5 5a7 7 0 0 0 12-2"/></svg><span>مرور و تمرین</span></button>
+      <button class="nav-item" data-page="achievements" type="button"><svg viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0Zm0 2H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 0v5m-4 3h8m-7-3h6"/></svg><span>دستاوردها</span></button>
+      <button class="nav-item" data-page="profile" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4 21a8 8 0 0 1 16 0Z"/></svg><span>پروفایل</span></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+</body>
+</html>
